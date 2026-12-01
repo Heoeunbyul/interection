@@ -2,6 +2,22 @@ body {
     font-family: jua;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+
+
 .헤더 {
     height: 72px;
     background: white;
@@ -23,6 +39,10 @@ body {
     margin-left: auto;
 }
 
+
+
+
+
 .섹션1 {
     position: relative;
     /* 부모 요소를 기준으로 자식의 위치를 지정하기 위해 relative로 설정*/
@@ -35,7 +55,7 @@ body {
 
 .섹션1텍스트 {
     position: absolute;
-    top: 8%;
+    top: 5%;
     left: 14%;
     width: 380px;
     z-index: 2;
@@ -53,6 +73,7 @@ body {
     padding: 10px 15px;
     margin-top: 15px;
     cursor: pointer;
+    /* 버튼에 마우스를 올렸을 때 커서가 포인터로 변경되도록 설정 */
 }
 
 .섹션1텍스트 div:nth-child(1) {
@@ -83,4 +104,102 @@ body {
     left: auto;
     right: 5%;
     z-index: 2;
+    /* 커비 이미지가 텍스트 위에 나타나도록 z-index를 높게 설정 */
+}
+
+
+
+
+
+
+
+.섹션2 {
+    width: 74%;
+    max-width: 1396px;
+    /* 최대 너비를 1396px로 제한 */
+    margin: 0 auto;
+    /* 가운데 정렬 */
+    padding-top: 400px;
+    padding-bottom: 70px;
+    position: relative;
+    background: white;
+
+}
+
+.프로필박스 {
+    width: 100%;
+    height: 500px;
+    background: #FFF6DD;
+    border-radius: 35px;
+    /* 모서리를 둥글게 처리 */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    position: relative;
+    z-index: 1;
+}
+
+.프로필왼쪽 {
+    width: 43%;
+}
+
+.프로필제목 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* 제목과 별 장식을 가로로 배치하고, 공간을 균등하게 분배 */
+
+    font-size: 28px;
+    color: #59413f;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+.프로필제목 span {
+    color: #ff789c;
+    font-size: 45px;
+}
+
+.프로필표 {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.프로필표 th,
+.프로필표 td {
+    border-top: 1px solid #ff8ca5;
+    border-bottom: 1px solid #ff8ca5;
+    padding: 18px 15px;
+    text-align: left;
+}
+
+.프로필표 th {
+    width: 30%;
+    color: #59413f;
+    border-right: 1px solid #ff8ca5;
+}
+
+.프로필표 td {
+    color: #ff668a;
+    font-weight: bold;
+}
+
+.프로필커비 {
+    width: 32%;
+    object-fit: contain;
+}
+
+.별장식 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.별장식 span {
+    color: #ffdf35;
+    font-size: 65px;
 }
