@@ -1,0 +1,46 @@
+body {
+    font-family: jua;
+}
+
+.헤더 {
+    height: 72px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 14%;
+}
+
+.로고 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.메뉴 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: auto;
+}
+
+.섹션1 {
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.섹션1텍스트 {
+    position: absolute;
+    width: 150px;
+}
+
+.커비1 {
+    position: absolute;
+    width: 800px;
+    top: 150px;
+    left: auto;
+    right: 5%;
+    z-index: 2;
+}
