@@ -24,6 +24,8 @@ body {
 }
 
 .섹션1 {
+    position: relative;
+    /* 부모 요소를 기준으로 자식의 위치를 지정하기 위해 relative로 설정*/
     height: 100%;
     top: 0;
     left: 0;
@@ -31,19 +33,51 @@ body {
     z-index: 0;
 }
 
+.섹션1텍스트 {
+    position: absolute;
+    top: 8%;
+    left: 14%;
+    width: 380px;
+    z-index: 2;
+    color: #59413f;
+}
+
 .섹션1텍스트 button {
+    position: absolute;
+    /* 부모 요소를 기준으로 자식의 위치를 지정하기 위해 absolute로 설정*/
     background: #ff78a0;
     color: white;
     border: none;
+    font-family: jua;
     border-radius: 30px;
     padding: 10px 15px;
-    font-family: jua;
     margin-top: 15px;
     cursor: pointer;
 }
 
+.섹션1텍스트 div:nth-child(1) {
+    /* 첫 번째 div에 대한 스타일 지정 */
+    font-size: 16px;
+    font-weight: regular;
+    color: #ff78a0;
+}
+
+.섹션1텍스트 div:nth-child(2) {
+    /* 첫 번째 div에 대한 스타일 지정 */
+    font-size: 36px;
+    font-weight: regular;
+}
+
+.섹션1텍스트 div:nth-child(3) {
+    /* 첫 번째 div에 대한 스타일 지정 */
+    font-size: 96px;
+    font-weight: regular;
+    color: #ff78a0;
+}
+
 .커비1 {
     position: absolute;
+    /* 부모 요소를 기준으로 자식의 위치를 지정하기 위해 absolute로 설정*/
     width: 800px;
     top: 150px;
     left: auto;
