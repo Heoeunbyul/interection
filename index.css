@@ -1,5 +1,5 @@
 body {
-    font-family: jua;
+    font-family: 'Jua', sans-serif;
 }
 
 * {
@@ -18,6 +18,8 @@ body {
 
 
 
+
+
 .헤더 {
     height: 72px;
     background: white;
@@ -25,6 +27,10 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 0 14%;
+}
+
+.헤더 img {
+    width: 100px;
 }
 
 .로고 {
@@ -39,23 +45,36 @@ body {
     margin-left: auto;
 }
 
+.헤더 div {
+    font-size: 13px;
+    color: #59413f;
+}
+
+
+
+
 
 
 
 
 .섹션1 {
     position: relative;
-    /* 부모 요소를 기준으로 자식의 위치를 지정하기 위해 relative로 설정*/
-    height: 100%;
+    height: 850px;
     top: 0;
     left: 0;
     object-fit: cover;
     z-index: 0;
 }
 
+.섹션1>img:first-child {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .섹션1텍스트 {
     position: absolute;
-    top: 5%;
+    top: 15%;
     left: 14%;
     width: 380px;
     z-index: 2;
@@ -64,48 +83,47 @@ body {
 
 .섹션1텍스트 button {
     position: absolute;
-    /* 부모 요소를 기준으로 자식의 위치를 지정하기 위해 absolute로 설정*/
     background: #ff78a0;
     color: white;
     border: none;
-    font-family: jua;
+    font-family: 'Jua', sans-serif;
     border-radius: 30px;
     padding: 10px 15px;
     margin-top: 15px;
     cursor: pointer;
-    /* 버튼에 마우스를 올렸을 때 커서가 포인터로 변경되도록 설정 */
 }
 
 .섹션1텍스트 div:nth-child(1) {
-    /* 첫 번째 div에 대한 스타일 지정 */
     font-size: 16px;
-    font-weight: regular;
     color: #ff78a0;
 }
 
 .섹션1텍스트 div:nth-child(2) {
-    /* 첫 번째 div에 대한 스타일 지정 */
     font-size: 36px;
-    font-weight: regular;
 }
 
 .섹션1텍스트 div:nth-child(3) {
-    /* 첫 번째 div에 대한 스타일 지정 */
     font-size: 96px;
-    font-weight: regular;
     color: #ff78a0;
+}
+
+.섹션1텍스트 p {
+    font-size: 16px;
+    line-height: 1.8;
 }
 
 .커비1 {
     position: absolute;
-    /* 부모 요소를 기준으로 자식의 위치를 지정하기 위해 absolute로 설정*/
-    width: 800px;
-    top: 150px;
+    width: 40%;
+    top: 90px;
     left: auto;
-    right: 5%;
+    right: 10%;
     z-index: 2;
-    /* 커비 이미지가 텍스트 위에 나타나도록 z-index를 높게 설정 */
+    object-fit: contain;
 }
+
+
+
 
 
 
@@ -116,13 +134,16 @@ body {
 .섹션2 {
     width: 74%;
     max-width: 1396px;
-    /* 최대 너비를 1396px로 제한 */
     margin: 0 auto;
-    /* 가운데 정렬 */
     padding-bottom: 70px;
     position: relative;
     background: white;
+}
 
+.커비모음 {
+    width: 100%;
+    height: auto;
+    margin-bottom: 0;
 }
 
 .프로필박스 {
@@ -130,7 +151,6 @@ body {
     height: 500px;
     background: #FFF6DD;
     border-radius: 35px;
-    /* 모서리를 둥글게 처리 */
 
     display: flex;
     align-items: center;
@@ -148,9 +168,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    /* 제목과 별 장식을 가로로 배치하고, 공간을 균등하게 분배 */
 
-    font-size: 28px;
+    font-size: 35px;
     color: #59413f;
     margin-bottom: 35px;
     font-weight: bold;
@@ -183,12 +202,12 @@ body {
 
 .프로필표 td {
     color: #ff668a;
-    font-weight: bold;
 }
 
-.프로필커비 {
+.커비얼굴 {
     width: 32%;
     object-fit: contain;
+    /* 이미지 비율 유지 */
 }
 
 .별장식 {
@@ -207,6 +226,11 @@ body {
 
 
 
+
+
+
+
+
 .섹션3 {
     width: 100%;
     height: 1050px;
@@ -217,7 +241,6 @@ body {
 }
 
 .섹션3::before {
-    /* 섹션3의 배경을 위한 가상 요소 */
     content: "";
     position: absolute;
     top: 0;
@@ -232,6 +255,7 @@ body {
 .능력제목 {
     position: relative;
     z-index: 1;
+
     display: flex;
     justify-content: center;
     align-items: center;
@@ -263,6 +287,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-around;
+    /* 2열 구성 */
 
     width: 85%;
     max-width: 1100px;
@@ -348,9 +373,10 @@ body {
 
 
 
+
 .섹션4 {
     width: 100%;
-    padding: 70px 0 100px;
+    padding: 100px 0 130px;
     background: white;
     position: relative;
 }
@@ -367,8 +393,8 @@ body {
     font-weight: bold;
 }
 
-.프렌즈제목 span,
-.시리즈제목 span {
+/* 프렌즈 제목 양쪽 선 */
+.프렌즈제목 span {
     width: 65px;
     height: 2px;
     background: #ff789c;
@@ -383,7 +409,7 @@ body {
 .프렌즈부제목,
 .시리즈부제목 {
     text-align: center;
-    font-size: 10px;
+    font-size: 16px;
     color: #927b78;
     margin-top: 12px;
 }
@@ -391,23 +417,24 @@ body {
 
 
 .프렌즈목록 {
-    width: 75%;
-    max-width: 1000px;
-    margin: 45px auto 0;
+    width: 82%;
+    max-width: 1150px;
+    margin: 60px auto 0;
 
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    /* 3개의 열로 구성된 그리드 레이아웃 */
-    gap: 25px;
+    gap: 35px;
 }
 
 .프렌즈카드 {
     text-align: center;
 }
 
+
+
 .프렌즈이미지 {
     width: 100%;
-    height: 210px;
+    height: 270px;
     border-radius: 45px;
 
     display: flex;
@@ -416,6 +443,10 @@ body {
 
     overflow: hidden;
 }
+
+
+
+
 
 .메타 {
     background: #e1d2ff;
@@ -429,24 +460,27 @@ body {
     background: #ffebc8;
 }
 
+
 .프렌즈이미지 img {
     width: 95%;
     height: 95%;
     object-fit: contain;
 }
 
+
 .프렌즈이름 {
     width: 85%;
     margin: -12px auto 15px;
     position: relative;
 
-    padding: 7px;
+    padding: 10px;
     border-radius: 30px;
 
     color: white;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: bold;
 }
+
 
 .메타이름표 {
     background: #b34ddd;
@@ -460,8 +494,157 @@ body {
     background: #ff8249;
 }
 
+
 .프렌즈카드 p {
-    font-size: 10px;
+    font-size: 13px;
     line-height: 1.8;
     color: #59413f;
+}
+
+
+
+
+
+
+
+
+
+
+.섹션5 {
+    width: 100%;
+    min-height: 1050px;
+    position: relative;
+    overflow: hidden;
+    padding: 100px 0;
+    text-align: center;
+}
+
+/* 시리즈 배경 이미지 */
+.시리즈배경 {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    clip-path: polygon(0 7%, 100% 0, 100% 100%, 0 100%);
+
+    z-index: 0;
+}
+
+
+.시리즈제목 {
+    position: relative;
+    z-index: 1;
+}
+
+
+.시리즈제목 span {
+    width: auto;
+    height: auto;
+    background: none;
+
+    color: #ff789c;
+    font-size: 35px;
+}
+
+
+.시리즈설명 {
+    position: relative;
+    z-index: 1;
+
+    text-align: center;
+    font-size: 13px;
+    color: #927b78;
+    margin-top: 12px;
+    margin-bottom: 45px;
+}
+
+
+.게임목록 {
+    position: relative;
+    z-index: 1;
+
+    width: 75%;
+    max-width: 1000px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* 4열로 구성 */
+    gap: 25px;
+}
+
+.게임목록 img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.시리즈버튼 {
+    position: relative;
+    z-index: 1;
+
+    margin-top: 35px;
+    padding: 10px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #ff78a0;
+    color: white;
+
+    font-family: 'Jua', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+.푸터 {
+    width: 100%;
+    height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-color: white;
+    text-align: center;
+}
+
+.푸터장식 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.푸터장식 span {
+    width: 100px;
+    height: 2px;
+    background-color: #ff789c;
+}
+
+.푸터장식 b {
+    color: #ff789c;
+    font-size: 30px;
+}
+
+.푸터 p:first-of-type {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.푸터 p:last-of-type {
+    font-size: 18px;
+    color: #888;
 }
