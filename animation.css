@@ -1,134 +1,177 @@
-/* ==============================
-   1. 기본 애니메이션
-============================== */
+/* =========================================
+   KIRBY ANIMATION EFFECT
+   PC + MOBILE
+========================================= */
 
-/* 위아래로 둥둥 떠다니는 효과 */
-@keyframes float {
 
-    0%,
-    100% {
-        transform: translateY(0);
-    }
+/* 1. 메인 텍스트 등장 */
 
-    50% {
-        transform: translateY(-15px);
-    }
+.섹션1-텍스트>* {
+    animation: 텍스트등장 0.9s ease-out both;
 }
 
-/* 천천히 회전하는 효과 */
-@keyframes rotate {
-    from {
-        transform: rotate(0deg);
-    }
+.섹션1-텍스트>*:nth-child(1) {
+    animation-delay: 0.1s;
+}
 
-    to {
-        transform: rotate(360deg);
-    }
+.섹션1-텍스트>*:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.섹션1-텍스트>*:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.섹션1-텍스트>*:nth-child(4) {
+    animation-delay: 0.55s;
 }
 
 
-/* ==============================
-   2. 기존 요소 애니메이션
-============================== */
+/* 2. 메인 커비 둥실둥실 */
 
-/* 이미지 호버 */
-.프렌즈카드 img {
-    transition: transform 0.3s ease;
+.커비1 {
+    animation:
+        커비등장 1s ease-out both,
+        커비둥실 3.5s ease-in-out 1s infinite;
 }
 
-.프렌즈카드:hover img {
-    transform: scale(1.08);
-}
-
-/* 버튼 호버 */
-.능력버튼 {
-    transition: transform 0.3s ease;
-}
-
-.능력버튼:hover {
-    transform: translateY(-5px);
-}
-
-/* 푸터 장식 */
-.푸터장식 {
-    animation: float 3s ease-in-out infinite;
-}
-
-/* ==============================
-   3. 스크롤 등장 애니메이션
-============================== */
-
-@keyframes scrollUp {
+@keyframes 커비등장 {
     from {
         opacity: 0;
-        transform: translateY(60px);
+        scale: 0.85;
     }
 
     to {
         opacity: 1;
-        transform: translateY(0);
+        scale: 1;
     }
 }
 
-/* 스크롤 애니메이션 지원 브라우저 */
-@supports (animation-timeline: view()) {
+@keyframes 커비둥실 {
 
-    .섹션2 .프로필박스,
-    .섹션2 .커비모음,
-    .섹션3 .능력제목,
-    .섹션3 .능력부제목,
-    .섹션3 .능력콘텐츠,
-    .섹션3 .능력버튼,
-    .섹션3 .능력설명,
-    .섹션3 .능력태그,
-    .섹션4 .프렌즈제목,
-    .섹션4 .프렌즈부제목,
-    .섹션4 .프렌즈이미지,
-    .섹션4 .프렌즈이름,
-    .섹션4 .프렌즈카드 p,
-    .섹션5 .시리즈제목,
-    .섹션5 .시리즈설명,
-    .섹션5 .게임목록,
-    .섹션5 .시리즈버튼 {
-        animation-name: scrollUp;
-        animation-duration: auto;
-        animation-timing-function: ease-out;
-        animation-fill-mode: both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 100%;
+    0%,
+    100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -12px;
     }
 }
 
-/* ==============================
-   4. 모바일 설정
-============================== */
 
-@media (max-width: 768px) {
+/* 3. 아래에서 위로 등장 */
 
-    @supports (animation-timeline: view()) {
+.스크롤등장 {
+    opacity: 0;
+    transform: translateY(45px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
 
-        .섹션2 .프로필박스,
-        .섹션2 .커비모음,
-        .섹션3 .능력제목,
-        .섹션3 .능력부제목,
-        .섹션3 .능력콘텐츠,
-        .섹션4 .프렌즈제목,
-        .섹션4 .프렌즈부제목,
-        .섹션4 .프렌즈이미지,
-        .섹션4 .프렌즈이름,
-        .섹션4 .프렌즈카드 p,
-        .섹션5 .시리즈제목,
-        .섹션5 .시리즈설명,
-        .섹션5 .게임목록,
-        .섹션5 .시리즈버튼 {
-            animation-range: entry 0% entry 100%;
+.스크롤등장.보임 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* 4. 프렌즈 카드 */
+
+.프렌즈카드 {
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+.프렌즈카드:hover {
+    transform: translateY(-10px);
+}
+
+
+/* 5. 프렌즈 이미지 */
+
+.프렌즈이미지 img {
+    transition: transform 0.5s ease;
+}
+
+.프렌즈카드:hover .프렌즈이미지 img {
+    transform: scale(1.08) rotate(-3deg);
+}
+
+
+/* 6. 게임 시리즈 카드 */
+
+.게임목록 img {
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+.게임목록 img:hover {
+    transform: translateY(-8px) scale(1.04);
+    filter: brightness(1.08);
+}
+
+
+/* 7. 버튼 효과 */
+
+.시리즈버튼,
+.능력버튼 {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.시리즈버튼:hover,
+.능력버튼:hover {
+    transform: scale(1.06);
+    box-shadow: 0 5px 12px rgba(255, 120, 160, 0.2);
+}
+
+
+/* 8. 프로필 박스 등장 */
+
+.프로필박스 {
+    transition-delay: 0.1s;
+}
+
+
+/* 9. 모바일 최적화 */
+
+@media screen and (max-width: 767px) {
+
+    .커비1 {
+        animation:
+            커비등장 0.9s ease-out both,
+            커비둥실 4s ease-in-out 0.9s infinite;
+    }
+
+    @keyframes 커비둥실 {
+
+        0%,
+        100% {
+            translate: 0 0;
+        }
+
+        50% {
+            translate: 0 -7px;
         }
     }
+
+    .스크롤등장 {
+        transform: translateY(25px);
+        transition-duration: 0.7s;
+    }
+
+    .프렌즈카드:hover,
+    .게임목록 img:hover {
+        transform: none;
+    }
 }
 
-/* ==============================
-   5. 애니메이션 최소화 설정
-============================== */
+
+/* 10. 모션 최소화 설정 */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -137,88 +180,11 @@
     *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
-        scroll-behavior: auto !important;
-    }
-}
-
-
-
-
-
-/* 첫 화면 글씨 등장 애니메이션 */
-
-@keyframes textUp {
-    from {
-        opacity: 0;
-        transform: translateY(40px);
+        transition-duration: 0.01ms !important;
     }
 
-    to {
+    .스크롤등장 {
         opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* 공통 애니메이션 */
-.섹션1텍스트>* {
-    opacity: 0;
-    animation: textUp 0.8s ease-out forwards;
-}
-
-/* 순서대로 등장 */
-.섹션1텍스트>*:nth-child(1) {
-    animation-delay: 0.1s;
-}
-
-.섹션1텍스트>*:nth-child(2) {
-    animation-delay: 0.3s;
-}
-
-.섹션1텍스트>*:nth-child(3) {
-    animation-delay: 0.5s;
-}
-
-.섹션1텍스트>*:nth-child(4) {
-    animation-delay: 0.7s;
-}
-
-.섹션1텍스트>*:nth-child(5) {
-    animation-delay: 0.9s;
-}
-
-
-
-
-
-
-/* =========================
-   전체 글씨 및 이미지 등장 효과
-========================= */
-
-@keyframes scrollUp {
-    from {
-        opacity: 0;
-        transform: translateY(40px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* 화면에 들어올 때 등장 */
-@supports (animation-timeline: view()) {
-
-    .섹션2 *,
-    .섹션3 *,
-    .섹션4 *,
-    .섹션5 * {
-        animation-name: scrollUp;
-        animation-duration: auto;
-        animation-timing-function: ease-out;
-        animation-fill-mode: both;
-        animation-timeline: view();
-        animation-range: entry 0% entry 100%;
+        transform: none;
     }
 }

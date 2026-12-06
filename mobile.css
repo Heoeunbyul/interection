@@ -208,119 +208,152 @@
 
 
     /* =====================================
-   SECTION 3 : ABILITIES 수정
+   SECTION 3 : ABILITIES
 ===================================== */
 
-    @media screen and (max-width: 767px) {
+    .섹션3 {
+        width: 100%;
+        height: 190vw;
+        min-height: 0;
+        padding-top: 12vw;
+        position: relative;
+        overflow: hidden;
+    }
 
-        .섹션3 {
-            height: 190vw;
-            min-height: 0;
-            padding-top: 12vw;
-            overflow: hidden;
-        }
+    /* 하늘색 배경 */
+    .섹션3::before {
+        width: 100%;
+        height: 100%;
+        clip-path: polygon(0 0, 100% 0, 100% 88%, 0 97%);
+    }
 
-        /* 제목 */
-        .능력제목 {
-            font-size: 5.1vw;
-            gap: 2vw;
-        }
+    /* 제목 */
+    .능력제목 {
+        position: relative;
+        z-index: 1;
 
-        .능력제목 span {
-            font-size: 5vw;
-        }
+        font-size: 5.1vw;
+        gap: 2vw;
+    }
 
-        .능력부제목 {
-            font-size: 2.5vw;
-            margin-top: 2vw;
-        }
+    .능력제목 span {
+        font-size: 5vw;
+    }
 
-        /* 전체 콘텐츠 */
-        .능력콘텐츠 {
-            width: 91%;
-            height: 120vw;
-            margin: 14vw auto 0;
-            position: relative;
-            display: block;
-        }
+    /* 부제목 */
+    .능력부제목 {
+        position: relative;
+        z-index: 1;
 
-        /* 왼쪽 설명 영역 */
-        .능력왼쪽 {
-            width: 100%;
-            text-align: left;
-        }
+        width: 90%;
+        margin: 2vw auto 0;
 
-        /* ICE 버튼 */
-        .능력버튼 {
-            width: 34vw;
-            height: 13vw;
-            font-size: 6vw;
+        text-align: center;
+        font-size: 2.5vw;
+    }
 
-            margin: 0 0 -6.5vw 0;
+    /* 전체 콘텐츠 */
+    .능력콘텐츠 {
+        position: relative;
+        z-index: 1;
 
-            position: relative;
-            z-index: 2;
-        }
+        width: 91%;
+        height: 125vw;
 
-        .능력버튼 img {
-            width: 18vw;
-            left: -3vw;
-            top: -7vw;
-        }
+        margin: 14vw auto 0;
 
-        /* 설명 박스 */
-        .능력설명 {
-            width: 100%;
-            min-height: 0;
-            padding: 12vw 5.5vw 9vw;
-            border-radius: 7vw;
-        }
+        display: block;
+    }
 
-        .능력설명 h3 {
-            font-size: 3.8vw;
-            margin-bottom: 6vw;
-        }
+    /* 설명 영역 */
+    .능력왼쪽 {
+        width: 100%;
+        text-align: left;
+    }
 
-        .능력설명 p {
-            font-size: 2.5vw;
-            line-height: 2;
-        }
+    /* ICE 버튼 */
+    .능력버튼 {
+        width: 34vw;
+        height: 13vw;
 
-        /* 태그 왼쪽 배치 */
-        .능력태그 {
-            position: absolute;
-            left: 0;
-            bottom: 38vw;
+        font-size: 6vw;
 
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 2.5vw;
+        margin: 0 0 -6.5vw 0;
 
-            margin: 0;
-        }
+        position: relative;
+        z-index: 2;
+    }
 
-        /* 해시태그 아래로 이동 */
-        .능력태그 {
-            bottom: 23vw;
-            left: 0;
-            gap: 2.5vw;
-        }
+    .능력버튼 img {
+        width: 18vw;
+        height: auto;
 
-        /* 커비 오른쪽으로 이동 */
-        .능력오른쪽 {
-            width: 78%;
-            right: -12%;
-            bottom: 12vw;
-        }
+        left: -3vw;
+        top: -7vw;
+    }
 
-        /* 커비 이미지 자체 이동 */
-        .능력오른쪽 img {
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-            transform: translateX(20vw);
-        }
+    /* 설명 박스 */
+    .능력설명 {
+        width: 100%;
+        min-height: 0;
+
+        padding: 12vw 5.5vw 9vw;
+
+        border-radius: 7vw;
+    }
+
+    .능력설명 h3 {
+        font-size: 3.8vw;
+        margin-bottom: 7vw;
+    }
+
+    .능력설명 p {
+        font-size: 2.5vw;
+        line-height: 2;
+    }
+
+    /* 해시태그 */
+    .능력태그 {
+        position: absolute;
+
+        left: 0;
+        top: 58vw;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 2.5vw;
+        margin: 0;
+    }
+
+    .능력태그 span {
+        min-width: 16.5vw;
+
+        padding: 1.8vw 4vw;
+
+        font-size: 3vw;
+        text-align: center;
+    }
+
+    /* 커비 오른쪽 배치 */
+    .능력오른쪽 {
+        width: 100%;
+        margin-top: 5vw;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* 커비 이미지 크기 확대 */
+    .능력오른쪽 img {
+        width: 100%;
+        max-width: none;
+        height: auto;
+        object-fit: contain;
+
+        transform: translateX(5vw);
     }
 
 
