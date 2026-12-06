@@ -1,0 +1,551 @@
+/* =========================================
+   KIRBY MOBILE
+   Reference : 360px
+========================================= */
+
+@media screen and (max-width: 767px) {
+
+    :root {
+        --page-margin: 4.5vw;
+        --section-padding: 14vw;
+        --column-gap: 5vw;
+        --card-gap: 9vw;
+        --content-gap: 7vw;
+        --title-gap: 2vw;
+        --pink: #ff789c;
+        --brown: #59413f;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+
+    /* =====================================
+       HEADER
+    ===================================== */
+
+    .헤더 {
+        width: 100%;
+        height: 19vw;
+        max-height: 72px;
+        min-height: 55px;
+        padding: 0 4vw;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .헤더 img {
+        width: 25vw;
+        max-width: 100px;
+    }
+
+    .헤더 div {
+        display: none;
+    }
+
+    .헤더::after {
+        content: "☰";
+        font-size: 21px;
+        color: var(--brown);
+    }
+
+
+    /* =====================================
+       SECTION 1 : HOME
+    ===================================== */
+
+    .섹션1 {
+        width: 100%;
+        height: 213vw;
+        max-height: none;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .섹션1>img:first-child {
+        position: absolute;
+        inset: 0;
+
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .섹션1텍스트 {
+        position: absolute;
+        top: 5%;
+        left: 4%;
+        width: 60%;
+    }
+
+    .섹션1텍스트 div:nth-child(1) {
+        font-size: 3.4vw;
+    }
+
+    .섹션1텍스트 div:nth-child(2) {
+        font-size: 6.3vw;
+        line-height: 1.35;
+    }
+
+    .섹션1텍스트 div:nth-child(3) {
+        font-size: 13.3vw;
+        line-height: 1.15;
+    }
+
+    .섹션1텍스트 p {
+        font-size: 2.8vw;
+        line-height: 1.8;
+        margin-top: 8vw;
+    }
+
+    .섹션1텍스트 button {
+        position: static;
+        margin-top: 3vw;
+        padding: 2vw 4vw;
+        font-size: 3vw;
+    }
+
+    .커비1 {
+        position: absolute;
+        width: 90%;
+        max-width: none;
+        height: auto;
+
+        top: 39%;
+        right: -8%;
+        left: auto;
+
+        object-fit: contain;
+    }
+
+
+    /* =====================================
+       SECTION 2 : ABOUT
+    ===================================== */
+
+    .섹션2 {
+        width: 92%;
+        max-width: none;
+        margin: 0 auto;
+        padding-bottom: 4vw;
+    }
+
+    .커비모음 {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .프로필박스 {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+
+        padding: 4vw 5.5vw 5vw;
+        border-radius: 5vw;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .프로필왼쪽 {
+        width: 100%;
+    }
+
+    .프로필제목 {
+        font-size: 4.2vw;
+        margin-bottom: 4vw;
+    }
+
+    .프로필제목 span {
+        font-size: 5vw;
+    }
+
+    .프로필표 {
+        width: 100%;
+        font-size: 2.8vw;
+    }
+
+    .프로필표 th,
+    .프로필표 td {
+        padding: 3.5vw 2.5vw;
+    }
+
+    .프로필표 th {
+        width: 35%;
+    }
+
+    .커비얼굴 {
+        display: none;
+    }
+
+    .별장식 {
+        margin-top: 3vw;
+        width: 100%;
+    }
+
+    .별장식 span {
+        font-size: 8.5vw;
+    }
+
+
+    /* =====================================
+   SECTION 3 : ABILITIES 수정
+===================================== */
+
+    @media screen and (max-width: 767px) {
+
+        .섹션3 {
+            height: 190vw;
+            min-height: 0;
+            padding-top: 12vw;
+            overflow: hidden;
+        }
+
+        /* 제목 */
+        .능력제목 {
+            font-size: 5.1vw;
+            gap: 2vw;
+        }
+
+        .능력제목 span {
+            font-size: 5vw;
+        }
+
+        .능력부제목 {
+            font-size: 2.5vw;
+            margin-top: 2vw;
+        }
+
+        /* 전체 콘텐츠 */
+        .능력콘텐츠 {
+            width: 91%;
+            height: 120vw;
+            margin: 14vw auto 0;
+            position: relative;
+            display: block;
+        }
+
+        /* 왼쪽 설명 영역 */
+        .능력왼쪽 {
+            width: 100%;
+            text-align: left;
+        }
+
+        /* ICE 버튼 */
+        .능력버튼 {
+            width: 34vw;
+            height: 13vw;
+            font-size: 6vw;
+
+            margin: 0 0 -6.5vw 0;
+
+            position: relative;
+            z-index: 2;
+        }
+
+        .능력버튼 img {
+            width: 18vw;
+            left: -3vw;
+            top: -7vw;
+        }
+
+        /* 설명 박스 */
+        .능력설명 {
+            width: 100%;
+            min-height: 0;
+            padding: 12vw 5.5vw 9vw;
+            border-radius: 7vw;
+        }
+
+        .능력설명 h3 {
+            font-size: 3.8vw;
+            margin-bottom: 6vw;
+        }
+
+        .능력설명 p {
+            font-size: 2.5vw;
+            line-height: 2;
+        }
+
+        /* 태그 왼쪽 배치 */
+        .능력태그 {
+            position: absolute;
+            left: 0;
+            bottom: 38vw;
+
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2.5vw;
+
+            margin: 0;
+        }
+
+        /* 해시태그 아래로 이동 */
+        .능력태그 {
+            bottom: 23vw;
+            left: 0;
+            gap: 2.5vw;
+        }
+
+        /* 커비 오른쪽으로 이동 */
+        .능력오른쪽 {
+            width: 78%;
+            right: -12%;
+            bottom: 12vw;
+        }
+
+        /* 커비 이미지 자체 이동 */
+        .능력오른쪽 img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            transform: translateX(20vw);
+        }
+    }
+
+
+    /* =====================================
+       SECTION 4 : FRIENDS
+    ===================================== */
+
+    .섹션4 {
+        width: 100%;
+        padding: 12vw 0 16vw;
+    }
+
+    .프렌즈제목 {
+        font-size: 5.2vw;
+        gap: 2vw;
+    }
+
+    .프렌즈제목 span {
+        width: 0;
+    }
+
+    .프렌즈제목 b {
+        font-size: 6vw;
+    }
+
+    .프렌즈부제목 {
+        width: 90%;
+        font-size: 2.8vw;
+        margin: 3vw auto 0;
+    }
+
+    .프렌즈목록 {
+        width: 100%;
+        max-width: none;
+
+        margin: 10vw auto 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        gap: 9vw;
+    }
+
+    .프렌즈카드 {
+        width: 85%;
+        text-align: center;
+    }
+
+    .프렌즈이미지 {
+        width: 58vw;
+        height: 58vw;
+
+        margin: 0 auto;
+        border-radius: 50%;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .프렌즈이미지 img {
+        width: 95%;
+        height: 95%;
+        object-fit: contain;
+    }
+
+    .프렌즈이름 {
+        width: 85%;
+
+        padding: 2.5vw;
+        margin: -4vw auto 3vw;
+
+        font-size: 3vw;
+    }
+
+    .프렌즈카드 p {
+        font-size: 2.5vw;
+        line-height: 1.8;
+        word-break: keep-all;
+    }
+
+
+    /* =====================================
+   SECTION 5 : SERIES (MOBILE)
+===================================== */
+
+    .섹션5 {
+        width: 100%;
+        min-height: 0;
+        height: 245vw;
+
+        position: relative;
+        overflow: hidden;
+
+        /* 제목과 콘텐츠 전체 아래로 이동 */
+        padding: 28vw 0 0;
+
+        text-align: center;
+    }
+
+    .시리즈배경 {
+        position: absolute;
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        /* 가로세로 비율 유지 */
+        object-position: center;
+
+        clip-path: polygon(0 7%,
+                100% 0,
+                100% 100%,
+                0 100%);
+
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    /* 시리즈 제목 */
+    .시리즈제목 {
+        position: relative;
+        z-index: 1;
+
+        font-size: 5.2vw;
+        gap: 2vw;
+
+        margin-top: 3vw;
+    }
+
+    /* 제목 장식 */
+    .시리즈제목 span {
+        font-size: 5vw;
+    }
+
+    /* 설명 */
+    .시리즈설명 {
+        position: relative;
+        z-index: 1;
+
+        width: 90%;
+        font-size: 2.7vw;
+
+        margin: 3vw auto 9vw;
+    }
+
+    /* 닌텐도 게임 목록 */
+    .게임목록 {
+        position: relative;
+        z-index: 1;
+
+        width: 84%;
+        max-width: none;
+
+        margin: 0 auto;
+
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 3vw;
+    }
+
+    /* 게임 이미지 */
+    .게임목록 img {
+        display: block;
+
+        width: 100%;
+        height: auto;
+
+        object-fit: contain;
+
+        pointer-events: none;
+    }
+
+    /* 더 보기 버튼 */
+    .시리즈버튼 {
+        position: relative;
+        z-index: 1;
+
+        margin-top: 9vw;
+        padding: 2.5vw 5vw;
+
+        font-size: 2.8vw;
+    }
+
+    /* =====================================
+       FOOTER
+    ===================================== */
+
+    .푸터 {
+        width: 100%;
+        height: 65vw;
+        min-height: 0;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        transform: translateY(-50vw);
+    }
+
+    .푸터장식 {
+        gap: 5vw;
+        margin-bottom: 6vw;
+    }
+
+    .푸터장식 span {
+        width: 25vw;
+        height: 1px;
+    }
+
+    .푸터장식 b {
+        font-size: 6vw;
+    }
+
+    .푸터 p:first-of-type {
+        font-size: 3.8vw;
+        margin-bottom: 2vw;
+    }
+
+    .푸터 p:last-of-type {
+        font-size: 2.8vw;
+    }
+
+}

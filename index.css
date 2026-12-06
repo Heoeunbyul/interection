@@ -695,68 +695,56 @@ body {
 
 
 
-
-/* =================================
-   MOBILE VERSION - 360px
-================================= */
+/* ==========================================
+   MOBILE RESPONSIVE - 360px
+========================================== */
 
 @media screen and (max-width: 360px) {
 
-
-    /* 전체 기본 설정 */
-
+    /* 공통 */
     html,
     body {
         width: 100%;
         overflow-x: hidden;
     }
 
-    body {
-        min-width: 320px;
+    * {
+        box-sizing: border-box;
     }
 
 
-    /* =================================
+    /* ==================================
        HEADER
-    ================================= */
+    ================================== */
 
     .헤더 {
-        width: 100%;
         height: 42px;
-        padding: 0 18px;
-
-        display: flex;
+        padding: 0 12px;
         justify-content: space-between;
-        align-items: center;
     }
 
     .헤더 img {
-        width: 75px;
+        width: 65px;
     }
-
-    /* PC 메뉴 숨기기 */
 
     .헤더 div {
         display: none;
     }
 
-    /* 햄버거 메뉴 */
-
     .헤더::after {
         content: "☰";
-        font-size: 19px;
+        font-size: 17px;
         color: #59413f;
-        cursor: pointer;
     }
 
 
-    /* =================================
+    /* ==================================
        SECTION 1 - HOME
-    ================================= */
+    ================================== */
 
     .섹션1 {
-        width: 100%;
         height: 310px;
+        width: 100%;
         overflow: hidden;
     }
 
@@ -767,52 +755,53 @@ body {
     }
 
     .섹션1텍스트 {
-        top: 12%;
-        left: 6%;
         width: 55%;
+        top: 12%;
+        left: 5%;
     }
 
     .섹션1텍스트 div:nth-child(1) {
-        font-size: 8px;
+        font-size: 7px;
     }
 
     .섹션1텍스트 div:nth-child(2) {
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .섹션1텍스트 div:nth-child(3) {
-        font-size: 38px;
+        font-size: 36px;
     }
 
     .섹션1텍스트 p {
-        font-size: 8px;
+        font-size: 7px;
         line-height: 1.7;
     }
 
     .섹션1텍스트 button {
         font-size: 8px;
-        padding: 6px 10px;
+        padding: 5px 9px;
         margin-top: 8px;
     }
 
     .커비1 {
-        width: 68%;
+        width: 75%;
         top: 125px;
-        right: -3%;
+        right: -8%;
     }
 
 
-    /* =================================
+    /* ==================================
        SECTION 2 - ABOUT
-    ================================= */
+    ================================== */
 
     .섹션2 {
         width: 94%;
-        padding-bottom: 35px;
+        padding-bottom: 25px;
     }
 
     .커비모음 {
         width: 100%;
+        height: auto;
         margin-bottom: 0;
     }
 
@@ -821,13 +810,12 @@ body {
         height: auto;
         min-height: 0;
 
-        padding: 18px 12px;
+        padding: 15px 10px;
 
-        border-radius: 20px;
+        border-radius: 18px;
 
         display: flex;
         flex-direction: column;
-        justify-content: center;
     }
 
     .프로필왼쪽 {
@@ -835,22 +823,22 @@ body {
     }
 
     .프로필제목 {
-        font-size: 15px;
-        margin-bottom: 15px;
+        font-size: 14px;
+        margin-bottom: 12px;
     }
 
     .프로필제목 span {
-        font-size: 19px;
+        font-size: 17px;
     }
 
     .프로필표 {
         width: 100%;
-        font-size: 9px;
+        font-size: 8px;
     }
 
     .프로필표 th,
     .프로필표 td {
-        padding: 10px 7px;
+        padding: 9px 7px;
     }
 
     .프로필표 th {
@@ -870,16 +858,17 @@ body {
     }
 
 
-    /* =================================
+    /* ==================================
        SECTION 3 - ABILITIES
-    ================================= */
+    ================================== */
 
     .섹션3 {
         width: 100%;
         height: auto;
         min-height: 0;
 
-        padding: 45px 0 65px;
+        padding: 45px 0 55px;
+
         overflow: hidden;
     }
 
@@ -889,25 +878,24 @@ body {
 
         clip-path: polygon(0 0,
                 100% 0,
-                100% 90%,
+                100% 88%,
                 0 100%);
     }
 
     .능력제목 {
-        font-size: 17px;
+        font-size: 16px;
         gap: 7px;
     }
 
     .능력제목 span {
-        font-size: 18px;
+        font-size: 17px;
     }
 
     .능력부제목 {
         width: 90%;
         margin: 10px auto 0;
-
-        font-size: 9px;
-        line-height: 1.6;
+        font-size: 8px;
+        line-height: 1.7;
     }
 
     .능력콘텐츠 {
@@ -925,16 +913,16 @@ body {
 
     .능력버튼 {
         width: 105px;
-        height: 43px;
+        height: 40px;
 
-        font-size: 19px;
+        font-size: 18px;
 
-        margin: 0 auto -20px;
+        margin: 0 auto -18px;
     }
 
     .능력버튼 img {
         width: 55px;
-        left: -25px;
+        left: -23px;
         top: -20px;
     }
 
@@ -942,30 +930,31 @@ body {
         width: 100%;
         min-height: 0;
 
-        padding: 38px 17px 25px;
+        padding: 35px 15px 22px;
 
-        border-radius: 28px;
+        border-radius: 25px;
     }
 
     .능력설명 h3 {
-        font-size: 12px;
-        margin-bottom: 12px;
+        font-size: 11px;
+        margin-bottom: 10px;
     }
 
     .능력설명 p {
         font-size: 8px;
-        line-height: 1.9;
+        line-height: 1.8;
     }
 
     .능력태그 {
+        display: flex;
         justify-content: flex-start;
-        gap: 6px;
+        gap: 5px;
         margin-top: 12px;
     }
 
     .능력태그 span {
-        font-size: 8px;
-        padding: 6px 10px;
+        font-size: 7px;
+        padding: 5px 9px;
     }
 
     .능력오른쪽 {
@@ -979,19 +968,18 @@ body {
     }
 
 
-    /* =================================
+    /* ==================================
        SECTION 4 - FRIENDS
-    ================================= */
+    ================================== */
 
     .섹션4 {
         width: 100%;
-        padding: 55px 0 65px;
+        padding: 50px 0 60px;
     }
 
-    .프렌즈제목,
-    .시리즈제목 {
-        font-size: 18px;
-        gap: 7px;
+    .프렌즈제목 {
+        font-size: 17px;
+        gap: 6px;
     }
 
     .프렌즈제목 span {
@@ -1005,17 +993,17 @@ body {
 
     .프렌즈부제목 {
         width: 90%;
+        font-size: 8px;
         margin: 10px auto 0;
-        font-size: 9px;
     }
 
     .프렌즈목록 {
         width: 65%;
-        margin: 35px auto 0;
+        margin: 30px auto 0;
 
         display: grid;
         grid-template-columns: 1fr;
-        gap: 35px;
+        gap: 30px;
     }
 
     .프렌즈카드 {
@@ -1024,8 +1012,8 @@ body {
     }
 
     .프렌즈이미지 {
-        width: 150px;
-        height: 150px;
+        width: 145px;
+        height: 145px;
 
         margin: 0 auto;
 
@@ -1035,38 +1023,38 @@ body {
     .프렌즈이미지 img {
         width: 95%;
         height: 95%;
+        object-fit: contain;
     }
 
     .프렌즈이름 {
         width: 85%;
         padding: 7px;
-        margin: -10px auto 12px;
+        margin: -10px auto 10px;
 
-        font-size: 10px;
+        font-size: 9px;
     }
 
     .프렌즈카드 p {
-        font-size: 8px;
+        font-size: 7px;
         line-height: 1.8;
         word-break: keep-all;
     }
 
 
-    /* =================================
+    /* ==================================
        SECTION 5 - SERIES
-    ================================= */
+    ================================== */
 
     .섹션5 {
         width: 100%;
-        min-height: 520px;
+        min-height: 480px;
 
-        padding: 65px 0 55px;
+        padding: 60px 0 45px;
     }
 
     .시리즈배경 {
         width: 100%;
         height: 100%;
-
         object-fit: cover;
 
         clip-path: polygon(0 5%,
@@ -1076,8 +1064,8 @@ body {
     }
 
     .시리즈제목 {
-        font-size: 18px;
-        gap: 8px;
+        font-size: 17px;
+        gap: 7px;
     }
 
     .시리즈제목 span {
@@ -1086,17 +1074,18 @@ body {
 
     .시리즈설명 {
         width: 90%;
+        font-size: 8px;
+
         margin: 10px auto 25px;
-        font-size: 9px;
     }
 
     .게임목록 {
-        width: 82%;
+        width: 85%;
         margin: 0 auto;
 
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        gap: 7px;
+        gap: 6px;
     }
 
     .게임목록 img {
@@ -1106,20 +1095,19 @@ body {
     }
 
     .시리즈버튼 {
-        margin-top: 22px;
-        padding: 8px 17px;
-
-        font-size: 9px;
+        margin-top: 20px;
+        padding: 7px 16px;
+        font-size: 8px;
     }
 
 
-    /* =================================
+    /* ==================================
        FOOTER
-    ================================= */
+    ================================== */
 
     .푸터 {
         width: 100%;
-        height: 190px;
+        height: 170px;
         padding: 20px 0;
     }
 
@@ -1138,12 +1126,238 @@ body {
     }
 
     .푸터 p:first-of-type {
-        font-size: 13px;
+        font-size: 12px;
         margin-bottom: 8px;
     }
 
     .푸터 p:last-of-type {
-        font-size: 9px;
+        font-size: 8px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   KIRBY ANIMATION EFFECT
+===================================== */
+
+/* 1. 메인 커비 둥실둥실 */
+.커비1 {
+    animation: kirbyFloat 3s ease-in-out infinite;
+}
+
+@keyframes kirbyFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+
+/* 2. 프로필 커비 모음 등장 */
+.커비모음 {
+    animation: popUp 1s ease-out both;
+}
+
+@keyframes popUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* 3. 별 장식 반짝반짝 */
+.별장식 span,
+.프렌즈제목 b,
+.시리즈제목 b {
+    animation: starTwinkle 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes starTwinkle {
+    from {
+        opacity: 0.6;
+        transform: scale(0.85) rotate(-10deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.15) rotate(10deg);
+    }
+}
+
+
+/* 4. 능력 커비 둥실둥실 */
+.능력오른쪽 img {
+    animation: kirbyFloat 3.5s ease-in-out infinite;
+}
+
+
+/* 5. ICE 버튼 통통 */
+.능력버튼 {
+    animation: buttonPop 2s ease-in-out infinite;
+}
+
+@keyframes buttonPop {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.04);
+    }
+}
+
+
+/* 6. 프렌즈 카드 마우스 호버 */
+.프렌즈카드 {
+    transition: transform 0.4s ease;
+}
+
+.프렌즈카드:hover {
+    transform: translateY(-12px);
+}
+
+.프렌즈이미지 img {
+    transition: transform 0.5s ease;
+}
+
+.프렌즈카드:hover .프렌즈이미지 img {
+    transform: scale(1.12) rotate(-5deg);
+}
+
+
+/* 7. 닌텐도 게임 이미지 호버 */
+.게임목록 img {
+    transition: transform 0.35s ease;
+    cursor: pointer;
+}
+
+.게임목록 img:hover {
+    transform: translateY(-10px) scale(1.06);
+}
+
+
+/* 8. 더 보기 버튼 */
+.시리즈버튼 {
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.시리즈버튼:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(255, 120, 160, 0.3);
+}
+
+
+/* 9. 프로필 별 애니메이션 */
+.별장식 span:nth-child(even) {
+    animation-delay: 0.3s;
+}
+
+.별장식 span:nth-child(odd) {
+    animation-delay: 0.6s;
+}
+
+
+/* 움직임 최소화 설정 */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+
+
+
+
+
+@keyframes 올라오기 {
+    from {
+        opacity: 0;
+        transform: translateY(80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 스크롤 등장 효과 */
+
+@supports (animation-timeline: view()) {
+
+    /* 프로필 */
+
+    .프로필박스,
+    .커비모음,
+
+    /* 능력 */
+
+    .능력제목,
+    .능력부제목,
+    .능력왼쪽,
+    .능력오른쪽,
+    .능력설명,
+    .능력태그,
+
+    /* 프렌즈 */
+
+    .프렌즈제목,
+    .프렌즈부제목,
+    .프렌즈카드,
+
+    /* 시리즈 */
+
+    .시리즈제목,
+    .시리즈설명,
+    .게임목록,
+    .시리즈버튼,
+
+    /* 푸터 */
+
+    .푸터장식,
+    .푸터 p {
+
+        animation-name: 올라오기;
+        animation-duration: 1s;
+        animation-timing-function: ease-out;
+        animation-fill-mode: both;
+
+        animation-timeline: view();
+        animation-range: entry 0% entry 100%;
     }
 
 }
